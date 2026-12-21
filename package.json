@@ -26,8 +26,8 @@
     "setup-hub": "node apps/setup-hub/src/index.js"
   },
   "devDependencies": {
-    "@types/node": "^24.0.0",
-    "typescript": "^7.0.2"
+    "@types/node": "^24.19.5",
+    "typescript": "^7.1.2"
   },
   "engines": {
     "node": ">=24.22.1"
